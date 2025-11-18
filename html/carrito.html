@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <!-- css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <!-- JS -->
+     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+     <script defer src="../JS/carrito.js"></script>
+     <script defer src="../JS/carritofucnion.js"></script>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+        <img class="logito" src="../icono/PolloIcono.jpg" alt="logo" height="40">
+        La cocina de Susana
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="../index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="Nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="Productos.html">Productos</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="Contactos.html">Contactos</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true"></a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link active" href="carrito.html">
+            🛒 Carrito <span id="carrito-count" class="badge bg-danger">0</span></a>
+            </li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+<div class="container mt-5">
+    <h2 class="mb-4">🛒 Carrito de Compras</h2>
+
+    <div id="carrito-lista" class="mb-4"></div>
+
+    <h3>Total: S/ <span id="carrito-total">0</span></h3>
+
+    <button class="btn btn-danger mt-3" onclick="vaciarCarrito()">Vaciar Carrito</button>
+</div>
+
+<br>
+<footer>
+        <div class="footer-content">
+            <!-- Columna 1: Navegación -->
+            <div class="footer-section">
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="../index.html">🏠 Inicio</a></li>
+                    <li><a href="#">📦 Productos</a></li>
+                    <li><a href="Nosotros.html">👥 Nosotros</a></li>
+                    <li><a href="Contactos.html">📧 Contáctanos</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 2: Información de Contacto -->
+            <div class="footer-section">
+                <h3>Contáctanos</h3>
+                <div class="contact-info">
+                    <p><strong>📍 Dirección:</strong><br>Av. Aviación 4555, Santiago de Surco 15038, Perú</p>
+                    <p><strong>📞 Teléfono:</strong><br>+51 123 456 789</p>
+                    <p><strong>✉️ Email:</strong><br>La-Cocina-De-Susana@gmail.com</p>
+                </div>
+            </div>
+
+            <!-- Columna 3: Redes Sociales -->
+            <!-- Columna 3: Redes Sociales -->
+            <div class="footer-section">
+            <h3>Subcripción</h3>
+            <p>¡Suscríbete para enterarte de nuestros nuevos lanzamientos!</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Su correo electrónico" required>
+                <button type="submit">SUSCRIBIRSE</button>
+            </form>
+        </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 Tu Empresa. Todos los derechos reservados.</p>
+            <p>
+                <a href="terminosYCondiciones.html">Términos y Condiciones</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

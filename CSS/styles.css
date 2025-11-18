@@ -1,0 +1,410 @@
+.container-fluid{
+    background-color: tomato;
+}
+
+.logito{
+    border-radius: 50%;
+}
+
+/* Reset y configuración base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Navbar personalizado */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff !important;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #333;
+}
+
+.logito {
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.logito:hover {
+    transform: scale(1.1);
+}
+
+.nav-link {
+    padding: 0.5rem 1rem !important;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+
+.nav-link:hover {
+    background-color: #f8f9fa;
+    color: #ff6b6b !important;
+}
+
+.nav-link.active {
+    color: #dc3545 !important;
+    font-weight: 600;
+    background-color: #fff3cd;
+    border-bottom: 3px solid #dc3545;
+}
+
+/* Carousel responsivo */
+#carouselExampleCaptions {
+    width: 100%;
+    height: calc(100vh - 56px); /* Altura completa menos el navbar */
+    position: relative;
+}
+
+.carousel-inner {
+    height: 100%;
+}
+
+.carousel-item {
+    height: 100%;
+}
+
+.carousel-item img {
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Mejora de captions */
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    bottom: 40px !important;
+    display: block !important;
+}
+
+.carousel-caption h5 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.carousel-caption p {
+    font-size: 1.1rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Botones del carousel */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 10%;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 1;
+}
+
+/* Indicadores del carousel */
+.carousel-indicators {
+    bottom: 20px;
+    margin-bottom: 0;
+    z-index: 15;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+
+/* Responsive Design */
+
+/* Tablets (768px - 991px) */
+@media (max-width: 991px) {
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+    
+    .nav-link {
+        padding: 0.75rem 1rem !important;
+    }
+    
+    #carouselExampleCaptions {
+        height: 60vh;
+    }
+    
+    .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+}
+
+/* Móviles grandes (576px - 767px) */
+@media (max-width: 767px) {
+    #carouselExampleCaptions {
+        height: 50vh;
+    }
+    
+    .carousel-caption {
+        padding: 15px;
+        bottom: 50px !important;
+        max-width: 90%;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+    }
+    
+    .carousel-caption h5 {
+        font-size: 1.2rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1rem;
+    }
+    
+    .logito {
+        height: 35px;
+    }
+    
+    .carousel-indicators {
+        bottom: 10px;
+    }
+}
+
+/* Móviles pequeños (menos de 576px) */
+@media (max-width: 575px) {
+    #carouselExampleCaptions {
+        height: 40vh;
+    }
+    
+    .carousel-caption {
+        padding: 10px 15px;
+        bottom: 45px !important;
+        display: block !important;
+        background: rgba(0, 0, 0, 0.8);
+        max-width: 85%;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+    }
+    
+    .carousel-caption h5 {
+        font-size: 1rem;
+        margin-bottom: 5px;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.75rem;
+        display: block !important;
+        line-height: 1.3;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 15%;
+    }
+    
+    .carousel-indicators {
+        bottom: 5px;
+    }
+    
+    .carousel-indicators button {
+        width: 8px;
+        height: 8px;
+    }
+    
+    .navbar-brand {
+        font-size: 0.9rem;
+    }
+}
+
+/* Pantallas extra grandes (1400px+) */
+@media (min-width: 1400px) {
+    .carousel-caption h5 {
+        font-size: 2.5rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 1.3rem;
+    }
+}
+
+/* Ajustes para modo landscape en móviles */
+@media (max-height: 500px) and (orientation: landscape) {
+    #carouselExampleCaptions {
+        height: 100vh;
+    }
+    
+    .carousel-caption {
+        display: none !important;
+    }
+}
+textarea{
+    resize: none;
+}
+
+.content {
+            flex: 1;
+            padding: 40px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+            color: white;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #1f1f1f 0%, #2d2d2d 100%);
+            color: white;
+            padding: 50px 20px 20px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            color: #ef4444;
+            font-weight: 600;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 14px;
+        }
+
+        .footer-section a {
+            color: #d1d5db;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-size: 0.95em;
+        }
+
+        .footer-section a:hover {
+            color: #ef4444;
+            transform: translateX(5px);
+        }
+
+        .contact-info {
+            line-height: 2;
+        }
+
+        .contact-info p {
+            margin-bottom: 12px;
+            color: #d1d5db;
+            font-size: 0.95em;
+        }
+
+        .contact-info p strong {
+            color: #ef4444;
+            font-weight: 600;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            width: 45px;
+            height: 45px;
+            background: rgba(239, 68, 68, 0.1);
+            border: 2px solid #ef4444;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            font-size: 1.2em;
+        }
+
+        .social-icons a:hover {
+            background: #ef4444;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(239, 68, 68, 0.4);
+        }
+
+        .footer-bottom {
+            border-top: 2px solid rgba(239, 68, 68, 0.3);
+            padding-top: 25px;
+            text-align: center;
+            color: #9ca3af;
+            font-size: 0.9em;
+        }
+
+        .footer-bottom p {
+            margin-bottom: 8px;
+        }
+
+        .footer-bottom a {
+            color: #ef4444;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+
+        .footer-bottom a:hover {
+            color: #dc2626;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 968px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+        }
+
+        @media (min-width: 969px) and (max-width: 1200px) {
+            .footer-content {
+                gap: 30px;
+            }
+        }
+    .card-img-top {
+    height: 250px;       /* Ajusta la altura a tu gusto */
+    object-fit: cover;  /* Recorta la imagen para que no se deforme */
+    width: 100%;        /* Ancho completo */
+}
+.carrito-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
